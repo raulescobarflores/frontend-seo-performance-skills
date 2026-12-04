@@ -1,0 +1,14 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Node / temporary artifacts
+node_modules/
+*.log
+lh-report-*.json
+stats.html
